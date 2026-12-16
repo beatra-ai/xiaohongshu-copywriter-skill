@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "zhongcao-note-copywriter",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "description": "Turn a product, experience, topic, or audience brief into Xiaohongshu title options, a readable note body, cover text, hashtags, and a natural comment starter.",
   "author": {
     "name": "Beatra AI",
@@ -37,7 +37,7 @@
         "privacyPolicyURL": "https://beatra.ai/privacy",
         "termsOfServiceURL": "https://beatra.ai/terms",
         "defaultPrompt": [
-          "用「小红薯·笔记文案制作」给我的手作陶瓷杯写一篇笔记，写给租房的上班族，要5个标题、首图文案和话题标签。"
+          "用「文案与笔记文案·种草文案制作」给我的手作陶瓷杯写一篇笔记，写给租房的上班族，要5个标题、首图文案和话题标签。"
         ],
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
